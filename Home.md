@@ -1,0 +1,17 @@
+Welcome to the ewc-playbooks wiki!
+
+# Some issues and solutions
+
+These playbooks have been test on podman 4.3.1 to work. On podman < 3, it doesn't. On EWC, it means one needs to upgrade from ubuntu 22 to eg 24.04:
+```shell
+sudo apt update
+sudo apt upgrade
+sudo apt dist-upgrade
+sudo apt do-release-upgrade
+```
+
+These playbooks assume podman in working. On the EWC, we have noticed that a new user needs to be assigned subuids and subgids, eg:
+```shell
+sudo usermod -v 10000-65535 bob
+sudo usermod -w 10000-65535 bob
+```
