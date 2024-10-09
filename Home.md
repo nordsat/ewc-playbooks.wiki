@@ -15,3 +15,5 @@ These playbooks assume podman in working. On the EWC, we have noticed that a new
 sudo usermod -v 10000-65535 bob
 sudo usermod -w 10000-65535 bob
 ```
+
+For transfering data with scp, using nohup (eg with the move_it.py script), the target host needs to have a `.ssh/authorized_keys` file, with 600 permissions (and the .ssh directory needs to be 700)
