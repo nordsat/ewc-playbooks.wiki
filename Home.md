@@ -24,9 +24,7 @@ And also to make `podman logs` work for bob:
 sudo usermod -a -G systemd-journal bob
 ```
 
-For transfering data with scp, using nohup (eg with the move_it.py script), the target host needs to have a `.ssh/authorized_keys` file, with 600 permissions (and the .ssh directory needs to be 700)
-
-To copy files to a server, from the terrestrial machine do:
+For transfering data with scp, using nohup (eg with the move_it.py script), the target host needs to have a `.ssh/authorized_keys` file, with 600 permissions (and the .ssh directory needs to be 700). One solution to have this is to use the following command:
 ```
 ssh-copy-id -i ~/.ssh/id_rsa.pub <ip of the machine to send to>
 ```
