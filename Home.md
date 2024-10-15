@@ -17,3 +17,15 @@ sudo usermod -w 10000-65535 bob
 ```
 
 For transfering data with scp, using nohup (eg with the move_it.py script), the target host needs to have a `.ssh/authorized_keys` file, with 600 permissions (and the .ssh directory needs to be 700)
+
+To copy files to a server, from the terrestrial machine do:
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub <ip of the machine to send to>
+```
+
+To use ansible to a machine
+```
+sudo mkdir /home/bob
+sudo chown bob:bob /home/bob
+sudo apt install acl
+```
