@@ -19,6 +19,10 @@ and then as that user:
 ```
 podman system migrate
 ```
+And also to make `podman logs` work for bob:
+```
+sudo usermod -a -G systemd-journal bob
+```
 
 For transfering data with scp, using nohup (eg with the move_it.py script), the target host needs to have a `.ssh/authorized_keys` file, with 600 permissions (and the .ssh directory needs to be 700)
 
