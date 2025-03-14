@@ -40,3 +40,8 @@ sudo mkdir /home/bob
 sudo chown bob:bob /home/bob
 sudo apt install acl
 ```
+
+If dns in not enabled for podman networks, but aardvark-dns is installed, you can try to reset podman:
+```
+podman system reset
+```
