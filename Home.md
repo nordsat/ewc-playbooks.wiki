@@ -45,3 +45,4 @@ If dns in not enabled for podman networks, but aardvark-dns is installed, you ca
 ```
 podman system reset
 ```
+followed by a vm restart.
