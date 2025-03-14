@@ -9,6 +9,11 @@ sudo apt upgrade
 sudo apt dist-upgrade
 sudo apt do-release-upgrade
 ```
+To be able to sudo as bob, add this to the /etc/sudoers file:
+```
+<my_username> ALL=(bob) NOPASSWD: ALL
+```
+
 
 These playbooks assume podman in working. On the EWC, we have noticed that a new user needs to be assigned subuids and subgids, eg:
 ```shell
